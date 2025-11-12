@@ -1,11 +1,11 @@
-# 📈 Real-Time Stock Price Prediction using LSTM
+# Real-Time Stock Price Prediction using LSTM
 
 This project builds a **real-time stock price prediction system** using historical data from Yahoo Finance and a **Long Short-Term Memory (LSTM)** neural network.  
 It demonstrates time-series forecasting, live data fetching, and visualization in **Google Colab**.
 
 ---
 
-## 🧠 Project Overview
+## Project Overview
 
 The goal is to predict the **next closing price** of a stock based on its recent historical prices.  
 The project:
@@ -17,7 +17,7 @@ The project:
 
 ---
 
-## 🧩 Tech Stack
+## Tech Stack
 
 - **Python**
 - **Google Colab**
@@ -30,7 +30,7 @@ The project:
 
 ---
 
-## 🚀 Workflow
+## Workflow
 
 ### 1. Data Collection
 Fetches historical OHLCV (Open, High, Low, Close, Volume) data using `yfinance`.
